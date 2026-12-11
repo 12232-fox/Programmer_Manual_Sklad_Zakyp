@@ -1,0 +1,1 @@
+# Programmer_Manual_Sklad_Zakyp
